@@ -16,5 +16,8 @@
     "url": "https://github.com/muqeet1001/bot/issues"
   },
   "homepage": "https://github.com/muqeet1001/bot#readme",
-  "description": ""
+  "description": "",
+  "dependencies": {
+    "discord.js": "^14.24.2"
+  }
 }
