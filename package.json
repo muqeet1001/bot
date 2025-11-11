@@ -18,6 +18,9 @@
   "homepage": "https://github.com/muqeet1001/bot#readme",
   "description": "",
   "dependencies": {
-    "discord.js": "^14.24.2"
+    "@google/genai": "^1.29.0",
+    "@google/generative-ai": "^0.24.1",
+    "discord.js": "^14.24.2",
+    "dotenv": "^17.2.3"
   }
 }
