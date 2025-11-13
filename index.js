@@ -25,7 +25,7 @@ client.on("messageCreate",async(message)=>{
         console.error("Error processing message:",error);
         await message.channel.send("Sorry, I encountered an error while processing your request.");
     }
-
+ 
 
 });
  
